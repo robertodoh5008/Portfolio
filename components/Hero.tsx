@@ -1,5 +1,6 @@
-import Image from "next/image";
 import { profile } from "@/data/profile";
+
+const photoSrc = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${profile.photo}`;
 
 const GitHubIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -52,9 +53,8 @@ export default function Hero() {
 
         {/* Name card */}
         <div className="flex items-center gap-4 bg-[rgb(var(--bg))] rounded-xl px-5 py-4">
-          <div className="relative w-16 h-16 shrink-0 rounded-full overflow-hidden">
-            <Image src={profile.photo} alt={profile.name} fill className="object-cover object-top" priority />
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={photoSrc} alt={profile.name} className="w-16 h-16 shrink-0 rounded-full object-cover object-top" />
           <div>
             <h1 className="text-lg font-bold tracking-tight text-[rgb(var(--fg))]">{profile.name}</h1>
             <p className="mt-0.5 text-sm text-[rgb(var(--muted))]">{profile.tagline}</p>
@@ -88,11 +88,7 @@ export default function Hero() {
         {/* Zone 1 — Name card */}
         <div className="flex items-center gap-4 bg-[rgb(var(--bg))] rounded-xl px-5 py-3 flex-1">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={profile.photo}
-            alt={profile.name}
-            className="w-14 h-14 shrink-0 rounded-full object-cover object-top"
-          />
+          <img src={photoSrc} alt={profile.name} className="w-14 h-14 shrink-0 rounded-full object-cover object-top" />
           <div>
             <h1 className="text-lg font-bold tracking-tight text-[rgb(var(--fg))] whitespace-nowrap">{profile.name}</h1>
             <p className="mt-0.5 text-sm text-[rgb(var(--muted))] whitespace-nowrap">{profile.tagline}</p>
