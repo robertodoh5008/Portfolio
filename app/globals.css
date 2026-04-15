@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 248 248 248;
+    --bg-card: 255 255 255;
+    --fg: 17 17 17;
+    --muted: 100 100 100;
+    --border: 220 220 220;
+  }
+
+  .dark {
+    --bg: 17 17 17;
+    --bg-card: 26 26 26;
+    --fg: 240 240 240;
+    --muted: 130 130 130;
+    --border: 44 44 44;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--bg));
+    color: rgb(var(--fg));
+  }
+
+  body {
+    @apply antialiased;
+    background-color: rgb(var(--bg));
+    color: rgb(var(--fg));
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
