@@ -12,6 +12,7 @@ export const profile = {
   // ── External links ──────────────────────────────────────────────────────────
   links: {
     github: "https://github.com/robertodoh5008",
+    portfolio: "#",
     linkedin: "https://linkedin.com/in/robert-odoh",
     // Replace "#" with the URL to your hosted resume PDF once uploaded
     resume: "/Robert Iheanyichukwu Odoh .pdf",
@@ -84,13 +85,13 @@ export const profile = {
       degree: "MSc Computer Science Co-op",
       school: "University of Windsor",
       year: "May 2023 – Dec 2025",
-      note: "Graduated with distinction. Coursework: Visual Processing, Advanced Software Engineering, Artificial Intelligence.",
+      note: "",
     },
     {
       degree: "BSc Honours Computer Science with Software Engineering Co-op",
       school: "University of Windsor",
       year: "Sep 2018 – Dec 2023",
-      note: "Graduated with distinction. Coursework: Software Engineering, Database Management Systems, Data Structures & Algorithms.",
+      note: "",
     },
   ],
 
@@ -139,6 +140,14 @@ export const profile = {
     {
       category: "Engineering Practices",
       items: ["Git / GitHub", "Azure DevOps", "CI/CD concepts", "Technical documentation", "Incident management"],
+    },
+    {
+      category: "Enterprise & Collaboration",
+      items: ["Microsoft Excel", "SharePoint", "Power BI", "Power Automate", "Microsoft Purview"],
+    },
+    {
+      category: "IT Operations",
+      items: ["Hardware / software inventory management", "Multi-site support", "On-call support environments"],
     },
   ],
 } as const;

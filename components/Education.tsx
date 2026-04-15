@@ -8,7 +8,7 @@ export default function Education() {
     >
       <h2
         id="education-heading"
-        className="text-sm font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-5"
+        className="text-base font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-5"
       >
         Education
       </h2>

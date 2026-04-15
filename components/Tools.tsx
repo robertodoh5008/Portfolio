@@ -8,7 +8,7 @@ export default function Tools() {
     >
       <h2
         id="tools-heading"
-        className="text-sm font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-4"
+        className="text-base font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-4"
       >
         Tools &amp; Technologies
       </h2>

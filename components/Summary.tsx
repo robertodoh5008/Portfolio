@@ -8,7 +8,7 @@ export default function Summary() {
     >
       <h2
         id="summary-heading"
-        className="text-sm font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-4"
+        className="text-base font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-4"
       >
         Summary
       </h2>

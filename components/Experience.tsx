@@ -4,11 +4,11 @@ export default function Experience() {
   return (
     <section
       aria-labelledby="experience-heading"
-      className="rounded-lg border border-[rgb(var(--border))] bg-[rgb(var(--bg-card))] p-6"
+      className="rounded-lg border border-[rgb(var(--border))] bg-[rgb(var(--bg-card))] p-6 h-full"
     >
       <h2
         id="experience-heading"
-        className="text-sm font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-7"
+        className="text-base font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-7"
       >
         Experience
       </h2>

@@ -4,11 +4,11 @@ export default function Skills() {
   return (
     <section
       aria-labelledby="skills-heading"
-      className="rounded-lg border border-[rgb(var(--border))] bg-[rgb(var(--bg-card))] p-6 flex-1"
+      className="rounded-lg border border-[rgb(var(--border))] bg-[rgb(var(--bg-card))] p-6"
     >
       <h2
         id="skills-heading"
-        className="text-sm font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-5"
+        className="text-base font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-5"
       >
         Skills
       </h2>
