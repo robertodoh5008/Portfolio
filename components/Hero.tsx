@@ -1,4 +1,3 @@
-import Image from "next/image";
 import ThemeToggle from "./ThemeToggle";
 import { profile } from "@/data/profile";
 
@@ -39,15 +38,14 @@ export default function Hero() {
 
         {/* Zone 1 — Avatar + Name + tagline */}
         <div className="flex items-center gap-4 sm:flex-1">
-          <div className="relative w-20 h-20 shrink-0 rounded-full overflow-hidden">
-            <Image
-              src={profile.photo}
-              alt={profile.name}
-              fill
-              className="object-cover object-top"
-              priority
-            />
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${profile.photo}`}
+            alt={profile.name}
+            width={80}
+            height={80}
+            className="w-20 h-20 rounded-full object-cover object-top shrink-0"
+          />
           <div>
             <h1 className="text-xl font-bold tracking-tight text-[rgb(var(--fg))] whitespace-nowrap">
               {profile.name}
