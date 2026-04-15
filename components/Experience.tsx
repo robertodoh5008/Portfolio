@@ -8,7 +8,7 @@ export default function Experience() {
     >
       <h2
         id="experience-heading"
-        className="text-sm font-bold uppercase tracking-widest text-[rgb(var(--fg))] mb-7"
+        className="text-sm font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-7"
       >
         Experience
       </h2>

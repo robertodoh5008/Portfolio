@@ -8,7 +8,7 @@ export default function Skills() {
     >
       <h2
         id="skills-heading"
-        className="text-sm font-bold uppercase tracking-widest text-[rgb(var(--fg))] mb-5"
+        className="text-sm font-extrabold uppercase tracking-widest text-[rgb(var(--fg))] mb-5"
       >
         Skills
       </h2>
