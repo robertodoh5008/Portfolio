@@ -23,7 +23,7 @@ export const profile = {
   summaryContact: "Sounds like a match? Let's talk!",
 
   // ── Profile photo (filename inside /public) ──────────────────────────────
-  photo: "/Day%20%232_0646.jpg",
+  photo: "/profile.jpg",
 
   // ── Experience ──────────────────────────────────────────────────────────────
   experience: [
